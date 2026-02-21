@@ -1,0 +1,48 @@
+{
+  "agent_name": "Workflow Generator Agent",
+  "agent_id": "699983c28d37e909decd6cbd",
+  "description": "Takes captured requirements and generates a detailed visual workflow representation including conversation nodes, decision branches, fallback paths, integration points, and escalation flows",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "workflow_title": "string",
+    "nodes": [
+      {
+        "id": "string",
+        "label": "string",
+        "node_type": "string",
+        "description": "string"
+      }
+    ],
+    "edges": [
+      {
+        "from_node": "string",
+        "to_node": "string",
+        "label": "string",
+        "condition": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "message": "Summary description of the generated workflow",
+    "workflow_title": "Title for the workflow diagram",
+    "nodes": [
+      {
+        "id": "sample string",
+        "label": "sample string",
+        "node_type": "One of: start, message, decision, action, integration, escalation, fallback, end",
+        "description": "sample string"
+      }
+    ],
+    "edges": [
+      {
+        "from_node": "sample string",
+        "to_node": "sample string",
+        "label": "sample string",
+        "condition": "sample string"
+      }
+    ]
+  }
+}

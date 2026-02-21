@@ -1,0 +1,37 @@
+{
+  "app_name": "ChatBot Journey Builder",
+  "agents": {
+    "Requirements Capture Agent": {
+      "agent_id": "6999839ee6cce9ba73b56e09",
+      "node_id": "requirements_agent",
+      "provider_id": "openai",
+      "model": "gpt-4o-mini",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "capabilities": ["text", "json"],
+      "response_schema_file": "response_schemas/requirements_capture_agent_response.json"
+    },
+    "Workflow Generator Agent": {
+      "agent_id": "699983c28d37e909decd6cbd",
+      "node_id": "workflow_agent",
+      "provider_id": "openai",
+      "model": "gpt-4o-mini",
+      "temperature": 0.4,
+      "top_p": 1,
+      "capabilities": ["text", "json"],
+      "response_schema_file": "response_schemas/workflow_generator_agent_response.json"
+    },
+    "Mockup Preview Agent": {
+      "agent_id": "699983c2059cef658bf46f3e",
+      "node_id": "mockup_agent",
+      "provider_id": "openai",
+      "model": "gpt-4o-mini",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "capabilities": ["text", "json"],
+      "response_schema_file": "response_schemas/mockup_preview_agent_response.json"
+    }
+  },
+  "workflow_pattern": "sequential",
+  "total_agents": 3
+}

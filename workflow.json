@@ -1,0 +1,69 @@
+{
+  "workflow_name": "ChatBot Journey Builder",
+  "workflow_description": "A multi-agent workflow that guides customers through chatbot journey design - from requirements capture through workflow generation to interactive mockup preview",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Customer Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "requirements_agent",
+      "type": "Agent",
+      "label": "Requirements Capture Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999839ee6cce9ba73b56e09",
+      "provider_id": "openai",
+      "model": "gpt-4o-mini",
+      "temperature": 0.5,
+      "top_p": 0.95
+    },
+    {
+      "id": "workflow_agent",
+      "type": "Agent",
+      "label": "Workflow Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699983c28d37e909decd6cbd",
+      "provider_id": "openai",
+      "model": "gpt-4o-mini",
+      "temperature": 0.4,
+      "top_p": 1
+    },
+    {
+      "id": "mockup_agent",
+      "type": "Agent",
+      "label": "Mockup Preview Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699983c2059cef658bf46f3e",
+      "provider_id": "openai",
+      "model": "gpt-4o-mini",
+      "temperature": 0.6,
+      "top_p": 0.95
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Blueprint Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "requirements_agent"
+    },
+    {
+      "source": "requirements_agent",
+      "target": "workflow_agent"
+    },
+    {
+      "source": "workflow_agent",
+      "target": "mockup_agent"
+    },
+    {
+      "source": "mockup_agent",
+      "target": "output_node"
+    }
+  ]
+}

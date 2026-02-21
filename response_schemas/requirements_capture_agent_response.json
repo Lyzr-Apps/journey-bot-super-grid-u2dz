@@ -1,0 +1,64 @@
+{
+  "agent_name": "Requirements Capture Agent",
+  "agent_id": "6999839ee6cce9ba73b56e09",
+  "description": "Guides customers through a structured yet conversational interview covering both business perspective (goals, KPIs, integrations) and end-user perspective (conversation flows, edge cases, escalation paths) to capture complete chatbot journey requirements",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "topics_covered": [
+      "string"
+    ],
+    "is_complete": "boolean",
+    "requirements_summary": {
+      "chatbot_name": "string",
+      "purpose": "string",
+      "target_audience": "string",
+      "conversation_flows": [
+        "string"
+      ],
+      "integrations": [
+        "string"
+      ],
+      "tone": "string",
+      "escalation_rules": [
+        "string"
+      ],
+      "edge_cases": [
+        "string"
+      ],
+      "success_metrics": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "message": "The conversational response message to display to the user",
+    "topics_covered": [
+      "sample string"
+    ],
+    "is_complete": false,
+    "requirements_summary": {
+      "chatbot_name": "sample string",
+      "purpose": "sample string",
+      "target_audience": "sample string",
+      "conversation_flows": [
+        "sample string"
+      ],
+      "integrations": [
+        "sample string"
+      ],
+      "tone": "sample string",
+      "escalation_rules": [
+        "sample string"
+      ],
+      "edge_cases": [
+        "sample string"
+      ],
+      "success_metrics": [
+        "sample string"
+      ]
+    }
+  }
+}

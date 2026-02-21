@@ -1,0 +1,72 @@
+{
+  "agent_name": "Mockup Preview Agent",
+  "agent_id": "699983c2059cef658bf46f3e",
+  "description": "Creates an interactive mockup chatbot simulation including sample multi-turn conversations, suggested UI layout, widget positioning, tone examples, and a live-style chat preview demonstrating the customer's specific chatbot journey",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "sample_conversations": [
+      {
+        "title": "string",
+        "scenario": "string",
+        "messages": [
+          {
+            "sender": "string",
+            "text": "string",
+            "quick_replies": [
+              "string"
+            ]
+          }
+        ]
+      }
+    ],
+    "ui_recommendations": {
+      "widget_position": "string",
+      "widget_size": "string",
+      "primary_color": "string",
+      "avatar_style": "string",
+      "chat_bubble_style": "string",
+      "mobile_behavior": "string"
+    },
+    "tone_examples": [
+      {
+        "scenario": "string",
+        "example_message": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "message": "Overview of the mockup preview",
+    "sample_conversations": [
+      {
+        "title": "sample string",
+        "scenario": "sample string",
+        "messages": [
+          {
+            "sender": "Either 'bot' or 'user'",
+            "text": "sample string",
+            "quick_replies": [
+              "sample string"
+            ]
+          }
+        ]
+      }
+    ],
+    "ui_recommendations": {
+      "widget_position": "sample string",
+      "widget_size": "sample string",
+      "primary_color": "sample string",
+      "avatar_style": "sample string",
+      "chat_bubble_style": "sample string",
+      "mobile_behavior": "sample string"
+    },
+    "tone_examples": [
+      {
+        "scenario": "sample string",
+        "example_message": "sample string"
+      }
+    ]
+  }
+}
